@@ -1,9 +1,6 @@
-# Minho
-
 **Python Backend / Applied AI**
 
-Python과 FastAPI를 중심으로 백엔드 개발을 공부하고 있습니다.  
-재즈 합주에서 겪었던 일정 조율 문제처럼, 일상에서 마주치는 불편을 작은 프로젝트로 해결해 보고 있습니다.
+Python과 FastAPI를 중심 백엔드 개발
 
 ## Projects
 
