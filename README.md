@@ -4,21 +4,45 @@ Python과 FastAPI를 중심 백엔드 개발
 
 ## Projects
 
-**[Rehearsal Planner](https://github.com/alsgh2030/rehearsal-planner)** · 개인 프로젝트 · MVP  
-멤버별 가능 시간을 바탕으로 합주 시간 추천, 일정 저장 및 링크 생성  
-`React` `FastAPI` `MySQL`
+### [React Team Project](https://github.com/alsgh2030/react-team-project)
+**2026.10 · 팀 프로젝트**
 
-**[Nakwon Records](https://github.com/PerfumesYung/Record_Team_Project)** · 팀 프로젝트  
-레코드 쇼핑몰의 장바구니, 주문·취소 및 재고 복구 기능 담당  
-`React` `FastAPI` `MySQL`
+영화 검색·감상평·별점·회원 페이지를 제공하는 영화 리뷰 웹앱입니다.
 
-**[AI Class Q&A](https://github.com/alsgh2030/ai-class-qa)** · 개인 프로젝트 · 개발 중  
-수업 자료 기반 질의응답 서비스. 현재 Qwen 모델의 추론과 추가 학습 실습 진행 중  
+- 담당: 영화 제목 검색 및 자동완성, 다크 모드, 0.5점 단위 별점
+- 영화 상세 화면 연동, 리뷰 페이지 이동 및 삭제 오류 수정
+
+`React` `React Router` `Tailwind CSS` `Vite`
+
+### [Nakwon Records](https://github.com/PerfumesYung/Record_Team_Project)
+**2026.11–12 · 팀 프로젝트**
+
+앨범을 탐색하고 구매할 수 있는 온라인 레코드 쇼핑몰입니다.
+
+- 담당: 장바구니 담기·수량 변경·삭제, 주문서 및 주문 내역 화면
+- 주문 생성·조회·취소 API와 취소 시 재고 복구 처리
+
+`React` `FastAPI` `MySQL` `SQLAlchemy`
+
+### [Rehearsal Planner](https://github.com/alsgh2030/rehearsal-planner)
+**2026.12 · 개인 프로젝트 · MVP**
+
+합주 멤버의 가능 시간을 모아 가장 많은 인원이 참석할 수 있는 일정을 추천하는 서비스입니다.
+
+- 30분 단위 연속 가능 시간 계산 및 참석 인원 기준 추천 로직
+- 시간 선택 UI, 추천 일정 생성, MySQL 저장 및 링크 조회 구현
+
+`React` `FastAPI` `MySQL` `SQLAlchemy`
+
+### [AI Class Q&A](https://github.com/alsgh2030/ai-class-qa)
+**2026.12 · 개인 프로젝트 · 개발 중**
+
+수업 자료(PDF·TXT)를 기반으로 질문에 근거 있는 답을 제공하는 RAG 서비스를 만드는 프로젝트입니다.
+
+- Qwen 사전학습 모델 로드, 대화 형식 변환, 토큰화 및 GPU 추론 실습
+- 추가 학습 및 문서 검색 기능 연동을 목표로 개발 중
+
 `Python` `PyTorch` `Transformers` `RAG`
-
-**[React Team Project](https://github.com/alsgh2030/react-team-project)** · 팀 프로젝트  
-영화 검색·상세 조회, 리뷰 작성·수정, 회원 페이지 및 다크 모드를 구현한 영화 리뷰 웹앱  
-`React` `React Router` `Tailwind CSS`
 
 ## Tech stack
 
