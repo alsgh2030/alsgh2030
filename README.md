@@ -5,7 +5,7 @@ Python과 FastAPI를 중심 백엔드 개발
 ## Projects
 
 ### [Python Console RPG](https://github.com/jin0105/mini-teamproject)
-**팀 프로젝트**
+**2026.09 · 팀 프로젝트**
 
 터미널에서 실행되는 텍스트 기반 RPG 게임입니다.
 
