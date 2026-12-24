@@ -9,6 +9,8 @@ Python과 FastAPI를 중심 백엔드 개발
 
 터미널에서 실행되는 텍스트 기반 RPG 게임입니다.
 
+- 담당: 게임 내 상점 및 사우나 기능 구현
+
 `Python`
 
 ### [React Team Project](https://github.com/alsgh2030/react-team-project)
