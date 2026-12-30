@@ -34,8 +34,6 @@ PDF·TXT를 등록하고 문서 검색 결과를 바탕으로 답변과 출처�
 - Librosa pYIN 기반 기본 주파수(F0) 추출, 파형·F0 시각화 및 Jupyter 실행 검증
 - 다음 단계: Whisper 일본어 전사, 문법·표현 피드백, 기준 음성과 억양 비교
 
-[음성 분석 실습 노트북](https://github.com/alsgh2030/japanese-speech-coach/blob/main/notebooks/01_speech_analysis.ipynb)
-
 `Python` `Librosa` `NumPy` `Matplotlib` `Jupyter` `FastAPI`
 
 ## Team Projects
