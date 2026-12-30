@@ -4,17 +4,6 @@ Python과 FastAPI를 중심으로 백엔드 개발과 응용 AI를 학습합니�
 
 ## Projects
 
-### [AI Class Q&A](https://github.com/alsgh2030/ai-class-qa)
-**2026.12 · 개인 프로젝트 · MVP 완료**
-
-PDF·TXT를 등록하고 문서 검색 결과를 바탕으로 답변과 출처를 제공하는 로컬 RAG 웹서비스입니다.
-
-- 문서 로딩·청크 분할, Ollama Nomic 임베딩 및 Chroma 벡터 검색 구현
-- Qwen 사전학습 모델 로컬 추론, 근거 기반 프롬프트 및 FastAPI 질문 API 구현
-- React 업로드·질문 UI 연결, 실제 모델 응답과 브라우저 연동 검증
-
-`Python` `FastAPI` `PyTorch` `LangChain` `Ollama` `Chroma` `React`
-
 ### [Python Console RPG](https://github.com/jin0105/mini-teamproject)
 **2026.09 · 팀 프로젝트**
 
@@ -53,6 +42,17 @@ PDF·TXT를 등록하고 문서 검색 결과를 바탕으로 답변과 출처�
 - 시간 선택 UI, 추천 일정 생성, MySQL 저장 및 링크 조회 구현
 
 `React` `FastAPI` `MySQL` `SQLAlchemy`
+
+### [AI Class Q&A](https://github.com/alsgh2030/ai-class-qa)
+**2026.12 · 개인 프로젝트 · MVP**
+
+PDF·TXT를 등록하고 문서 검색 결과를 바탕으로 답변과 출처를 제공하는 로컬 RAG 웹서비스입니다.
+
+- 문서 로딩·청크 분할, Ollama Nomic 임베딩 및 Chroma 벡터 검색 구현
+- Qwen 사전학습 모델 로컬 추론, 근거 기반 프롬프트 및 FastAPI 질문 API 구현
+- React 업로드·질문 UI 연결, 실제 모델 응답과 브라우저 연동 검증
+
+`Python` `FastAPI` `PyTorch` `LangChain` `Ollama` `Chroma` `React`
 
 ## Tech stack
 
