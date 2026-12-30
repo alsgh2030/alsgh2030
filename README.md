@@ -1,8 +1,19 @@
 **Python Backend / Applied AI**
 
-Python과 FastAPI를 중심 백엔드 개발
+Python과 FastAPI를 중심으로 백엔드 개발과 응용 AI를 학습합니다.
 
 ## Projects
+
+### [AI Class Q&A](https://github.com/alsgh2030/ai-class-qa)
+**2026.12 · 개인 프로젝트 · MVP 완료**
+
+PDF·TXT를 등록하고 문서 검색 결과를 바탕으로 답변과 출처를 제공하는 로컬 RAG 웹서비스입니다.
+
+- 문서 로딩·청크 분할, Ollama Nomic 임베딩 및 Chroma 벡터 검색 구현
+- Qwen 사전학습 모델 로컬 추론, 근거 기반 프롬프트 및 FastAPI 질문 API 구현
+- React 업로드·질문 UI 연결, 실제 모델 응답과 브라우저 연동 검증
+
+`Python` `FastAPI` `PyTorch` `LangChain` `Ollama` `Chroma` `React`
 
 ### [Python Console RPG](https://github.com/jin0105/mini-teamproject)
 **2026.09 · 팀 프로젝트**
@@ -43,22 +54,13 @@ Python과 FastAPI를 중심 백엔드 개발
 
 `React` `FastAPI` `MySQL` `SQLAlchemy`
 
-### [AI Class Q&A](https://github.com/alsgh2030/ai-class-qa)
-**2026.12 · 개인 프로젝트 · 개발 중**
-
-수업 자료(PDF·TXT)를 기반으로 질문에 근거 있는 답을 제공하는 RAG 서비스를 만드는 프로젝트입니다.
-
-- Qwen 사전학습 모델 로드, 대화 형식 변환, 토큰화 및 GPU 추론 실습
-- 추가 학습 및 문서 검색 기능 연동을 목표로 개발 중
-
-`Python` `PyTorch` `Transformers` `RAG`
-
 ## Tech stack
 
 | Backend | Frontend | AI & Data |
 | :--- | :--- | :--- |
 | Python · FastAPI | JavaScript · React | PyTorch · scikit-learn |
 | MySQL · SQLAlchemy | Vite · Tailwind CSS | Pandas · NumPy · Transformers |
+| REST API · Pydantic | Axios · Lucide | LangChain · Ollama · Chroma |
 
 Git · Linux · Docker
 
