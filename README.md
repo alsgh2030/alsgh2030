@@ -2,36 +2,7 @@
 
 Python과 FastAPI를 중심으로 백엔드 개발과 응용 AI를 학습합니다.
 
-## Projects
-
-### [Python Console RPG](https://github.com/jin0105/mini-teamproject)
-**2026.09 · 팀 프로젝트**
-
-터미널에서 실행되는 텍스트 기반 RPG 게임입니다.
-
-- 담당: 게임 내 상점 및 사우나 기능 구현
-
-`Python`
-
-### [React Team Project](https://github.com/alsgh2030/react-team-project)
-**2026.10 · 팀 프로젝트**
-
-영화 검색·감상평·별점·회원 페이지를 제공하는 영화 리뷰 웹앱입니다.
-
-- 담당: 영화 제목 검색 및 자동완성, 다크 모드, 0.5점 단위 별점
-- 영화 상세 화면 연동, 리뷰 페이지 이동 및 삭제 오류 수정
-
-`React` `React Router` `Tailwind CSS` `Vite`
-
-### [Nakwon Records](https://github.com/PerfumesYung/Record_Team_Project)
-**2026.11–12 · 팀 프로젝트**
-
-앨범을 탐색하고 구매할 수 있는 온라인 레코드 쇼핑몰입니다.
-
-- 담당: 장바구니 담기·수량 변경·삭제, 주문서 및 주문 내역 화면
-- 주문 생성·조회·취소 API와 취소 시 재고 복구 처리
-
-`React` `FastAPI` `MySQL` `SQLAlchemy`
+## Personal Projects
 
 ### [Rehearsal Planner](https://github.com/alsgh2030/rehearsal-planner)
 **2026.12 · 개인 프로젝트 · MVP**
@@ -66,6 +37,37 @@ PDF·TXT를 등록하고 문서 검색 결과를 바탕으로 답변과 출처�
 [음성 분석 실습 노트북](https://github.com/alsgh2030/japanese-speech-coach/blob/main/notebooks/01_speech_analysis.ipynb)
 
 `Python` `Librosa` `NumPy` `Matplotlib` `Jupyter` `FastAPI`
+
+## Team Projects
+
+### [Python Console RPG](https://github.com/jin0105/mini-teamproject)
+**2026.09 · 팀 프로젝트**
+
+터미널에서 실행되는 텍스트 기반 RPG 게임입니다.
+
+- 담당: 게임 내 상점 및 사우나 기능 구현
+
+`Python`
+
+### [React Team Project](https://github.com/alsgh2030/react-team-project)
+**2026.10 · 팀 프로젝트**
+
+영화 검색·감상평·별점·회원 페이지를 제공하는 영화 리뷰 웹앱입니다.
+
+- 담당: 영화 제목 검색 및 자동완성, 다크 모드, 0.5점 단위 별점
+- 영화 상세 화면 연동, 리뷰 페이지 이동 및 삭제 오류 수정
+
+`React` `React Router` `Tailwind CSS` `Vite`
+
+### [Nakwon Records](https://github.com/PerfumesYung/Record_Team_Project)
+**2026.11–12 · 팀 프로젝트**
+
+앨범을 탐색하고 구매할 수 있는 온라인 레코드 쇼핑몰입니다.
+
+- 담당: 장바구니 담기·수량 변경·삭제, 주문서 및 주문 내역 화면
+- 주문 생성·조회·취소 API와 취소 시 재고 복구 처리
+
+`React` `FastAPI` `MySQL` `SQLAlchemy`
 
 ## Tech stack
 
